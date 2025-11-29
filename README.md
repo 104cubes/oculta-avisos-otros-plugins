@@ -23,3 +23,4 @@ Con un solo archivo y sin configuraciones extra, tu backend vuelve a ser limpio 
 ## 🔧 Instalación
 
 1. Descarga o clona este repositorio en tu carpeta de plugins:
+2. Activa el plugin desde tu panel de plugins.
